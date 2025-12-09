@@ -57,6 +57,11 @@
     "jsSrcsDir": "js",
     "android": {
       "javaPackageName": "org.reactnative.maskedview"
+    },
+    "ios": {
+      "componentProvider": {
+        "RNCMaskedView": "RNCMaskedViewComponentView"
+      }
     }
   }
 }
