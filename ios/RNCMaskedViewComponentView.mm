@@ -33,12 +33,12 @@ using namespace facebook::react;
         self.maskView = childComponentView;
         return;
     }
-    [self addSubview:childComponentView];
+    [self insertSubview:childComponentView atIndex:index - 1];
 }
 
 - (void)unmountChildComponentView:(UIView<RCTComponentViewProtocol> *)childComponentView index:(NSInteger)index
 {
-    if (index == 0) {
+    if (index == 0 && self.maskView != nil) {
         self.maskView = nil;
         return;
     }
